@@ -1,26 +1,26 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.28307.1525
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PTplugin", "PTplugin\PTplugin.vcxproj", "{EA7871E5-2E8B-4E7A-891D-EA07DF18074B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UltrapreciseBonding", "UltrapreciseBonding\UltrapreciseBonding.csproj", "{DA012943-63D2-435F-B1EF-2179664854D2}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TEST", "TEST\TEST.vcxproj", "{6CA64001-9053-4057-BFD4-D9BBBC670D83}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IniFileHelper", "IniFileHelper\IniFileHelper.csproj", "{0D59D6CA-2D34-4099-9E87-F7F78E776181}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|x64 = Debug|x64
-		Release|x64 = Release|x64
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{EA7871E5-2E8B-4E7A-891D-EA07DF18074B}.Debug|x64.ActiveCfg = Debug|x64
-		{EA7871E5-2E8B-4E7A-891D-EA07DF18074B}.Debug|x64.Build.0 = Debug|x64
-		{EA7871E5-2E8B-4E7A-891D-EA07DF18074B}.Release|x64.ActiveCfg = Release|x64
-		{EA7871E5-2E8B-4E7A-891D-EA07DF18074B}.Release|x64.Build.0 = Release|x64
-		{6CA64001-9053-4057-BFD4-D9BBBC670D83}.Debug|x64.ActiveCfg = Debug|x64
-		{6CA64001-9053-4057-BFD4-D9BBBC670D83}.Debug|x64.Build.0 = Debug|x64
-		{6CA64001-9053-4057-BFD4-D9BBBC670D83}.Release|x64.ActiveCfg = Release|x64
-		{6CA64001-9053-4057-BFD4-D9BBBC670D83}.Release|x64.Build.0 = Release|x64
+		{DA012943-63D2-435F-B1EF-2179664854D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA012943-63D2-435F-B1EF-2179664854D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA012943-63D2-435F-B1EF-2179664854D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA012943-63D2-435F-B1EF-2179664854D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D59D6CA-2D34-4099-9E87-F7F78E776181}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D59D6CA-2D34-4099-9E87-F7F78E776181}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D59D6CA-2D34-4099-9E87-F7F78E776181}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D59D6CA-2D34-4099-9E87-F7F78E776181}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
